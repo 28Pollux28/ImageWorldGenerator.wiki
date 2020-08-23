@@ -1,4 +1,3 @@
-# GenMap Wiki
 ## Pages
-*[Color Palette](//)
+* [Color Palette](//)
 ***
