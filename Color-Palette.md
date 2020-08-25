@@ -1,35 +1,35 @@
 In this page is listed the different color codes to use to draw the image map.
 Clicking the link next to the Biome will redirect you towards <https://www.color-hex.com> in which you'll be able to view the color.
 | Biome name                       | Biome id |                         Biome color                          | Color Code |
-| -------------------------------- | -------: | :---------------------------------------------------------- |--------: | :
-| Ocean                            |        0 |              ![Ocean](https://imgur.com/NL50X3G.png)              |  |
-| Plains                           |        1 |             ![Plains](https://imgur.com/pisAiYc.png)              |  |
-| Desert                           |        2 |             ![Desert](https://imgur.com/mIX0qHG.png)              |  |
-| Mountains                        |        3 |            ![Mountains](https://imgur.com/mglneoW.png)            |  |
-| Forest                           |        4 |             ![Forest](https://imgur.com/2jAVBsi.png)              |  |
-| Taiga                            |        5 |              ![Taiga](https://imgur.com/RkQxftx.png)              |  |
-| Swamp                            |        6 |              ![Swamp](https://imgur.com/4FaI0FH.png)              |  |
-| River                            |        7 |              ![River](https://imgur.com/iMSzPQQ.png)              |  |
-| Nether Wastes                    |        8 |          ![Nether Wastes](https://imgur.com/fPCXtWK.png)          |  |
-| The End                          |        9 |             ![The End](https://imgur.com/s9oIj5a.png)             |  |
-| Frozen Ocean                     |       10 |          ![Frozen Ocean](https://imgur.com/9CA2jsI.png)          |  |
-| Frozen River                     |       11 |          ![Frozen River](https://imgur.com/3uDx7We.png)          |  |
-| Snowy Tundra                     |       12 |          ![Snowy Tundra](https://imgur.com/KV560fN.png)          |  |
-| Snowy Mountains                  |       13 |        ![Snowy Mountains](https://imgur.com/ReuIYIT.png)         |  |
-| Mushroom Fields                  |       14 |        ![Mushroom Fields](https://imgur.com/Hl0NIwE.png)         |  |
-| Mushroom Field Shore             |       15 |      ![Mushroom Field Shore](https://imgur.com/vkuRQ9r.png)      |  |
-| Beach                            |       16 |             ![Beach](https://imgur.com/5cBLfZP.png)              |  |
-| Desert Hills                     |       17 |          ![Desert Hills](https://imgur.com/8Pr9soB.png)          |  |
-| Wooded Hills                     |       18 |          ![Wooded Hills](https://imgur.com/8GRPz4V.png)          |  |
-| Taiga Hills                      |       19 |          ![Taiga Hills](https://imgur.com/4O4PIy2.png)           |  |
-| Mountain Edge                    |       20 |         ![Mountain Edge](https://imgur.com/TH1XYX0.png)          |  |
-| Jungle                           |       21 |             ![Jungle](https://imgur.com/Pw434pz.png)             |  |
-| Jungle Hills                     |       22 |          ![Jungle Hills](https://imgur.com/G9QGpdp.png)          |  |
-| Jungle Edge                      |       23 |          ![Jungle Edge](https://imgur.com/kmEDIFz.png)           |  |
-| Deep Ocean                       |       24 |           ![Deep Ocean](https://imgur.com/02AXTZ6.png)           |  |
-| Stone Shore                      |       25 |          ![Stone Shore](https://imgur.com/IZeurrv.png)           |  |
-| Snowy Beach                      |       26 |          ![Snowy Beach](https://imgur.com/a1g4ZEs.png)           |  |
-| Birch Forest                     |       27 |          ![Birch Forest](https://imgur.com/aUiKVvx.png)          |  |
+| -------------------------------- | -------: | :---------------------------------------------------------- |------------|
+| Ocean                            |        0 |              ![Ocean](https://imgur.com/NL50X3G.png)              |------------|
+| Plains                           |        1 |             ![Plains](https://imgur.com/pisAiYc.png)              |            |
+| Desert                           |        2 |             ![Desert](https://imgur.com/mIX0qHG.png)              |            |
+| Mountains                        |        3 |            ![Mountains](https://imgur.com/mglneoW.png)            |            |
+| Forest                           |        4 |             ![Forest](https://imgur.com/2jAVBsi.png)              |            |
+| Taiga                            |        5 |              ![Taiga](https://imgur.com/RkQxftx.png)              |            |
+| Swamp                            |        6 |              ![Swamp](https://imgur.com/4FaI0FH.png)              |            |
+| River                            |        7 |              ![River](https://imgur.com/iMSzPQQ.png)              |            |
+| Nether Wastes                    |        8 |          ![Nether Wastes](https://imgur.com/fPCXtWK.png)          |            |
+| The End                          |        9 |             ![The End](https://imgur.com/s9oIj5a.png)             |            |
+| Frozen Ocean                     |       10 |          ![Frozen Ocean](https://imgur.com/9CA2jsI.png)           |            |
+| Frozen River                     |       11 |          ![Frozen River](https://imgur.com/3uDx7We.png)           |            |
+| Snowy Tundra                     |       12 |          ![Snowy Tundra](https://imgur.com/KV560fN.png)           |            |
+| Snowy Mountains                  |       13 |        ![Snowy Mountains](https://imgur.com/ReuIYIT.png)          |            |
+| Mushroom Fields                  |       14 |        ![Mushroom Fields](https://imgur.com/Hl0NIwE.png)          |            |
+| Mushroom Field Shore             |       15 |      ![Mushroom Field Shore](https://imgur.com/vkuRQ9r.png)       |            |
+| Beach                            |       16 |             ![Beach](https://imgur.com/5cBLfZP.png)               |            |
+| Desert Hills                     |       17 |          ![Desert Hills](https://imgur.com/8Pr9soB.png)           |            |
+| Wooded Hills                     |       18 |          ![Wooded Hills](https://imgur.com/8GRPz4V.png)           |            |
+| Taiga Hills                      |       19 |          ![Taiga Hills](https://imgur.com/4O4PIy2.png)            |            |
+| Mountain Edge                    |       20 |         ![Mountain Edge](https://imgur.com/TH1XYX0.png)           |            |
+| Jungle                           |       21 |             ![Jungle](https://imgur.com/Pw434pz.png)              |            |
+| Jungle Hills                     |       22 |          ![Jungle Hills](https://imgur.com/G9QGpdp.png)           |            |
+| Jungle Edge                      |       23 |          ![Jungle Edge](https://imgur.com/kmEDIFz.png)            |            |
+| Deep Ocean                       |       24 |           ![Deep Ocean](https://imgur.com/02AXTZ6.png)            |            |
+| Stone Shore                      |       25 |          ![Stone Shore](https://imgur.com/IZeurrv.png)            |            |
+| Snowy Beach                      |       26 |          ![Snowy Beach](https://imgur.com/a1g4ZEs.png)            |            |
+| Birch Forest                     |       27 |          ![Birch Forest](https://imgur.com/aUiKVvx.png)           |            |
 | Birch Forest Hills               |       28 |       ![Birch Forest Hills](https://imgur.com/bO1Er2T.png)       |  |
 | Dark Forest                      |       29 |          ![Dark Forest](https://imgur.com/qBpQf4D.png)           |  |
 | Snowy Taiga                      |       30 |          ![Snowy Taiga](https://imgur.com/ZkLtiIt.png)           |  |
