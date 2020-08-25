@@ -1,7 +1,7 @@
 In this page is listed the different color codes to use to draw the image map.
 Clicking the link next to the Biome will redirect you towards <https://www.color-hex.com> in which you'll be able to view the color.
 | Biome name                       | Biome id |                         Biome color                          | Color Code |
-| -------------------------------- | -------: | :----------------------------------------------------------: |  |
+| -------------------------------- | -------: | :---------------------------------------------------------- |--|:
 | Ocean                            |        0 |              ![Ocean](https://imgur.com/NL50X3G.png)              |  |
 | Plains                           |        1 |             ![Plains](https://imgur.com/pisAiYc.png)              |  |
 | Desert                           |        2 |             ![Desert](https://imgur.com/mIX0qHG.png)              |  |
