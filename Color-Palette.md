@@ -1,5 +1,5 @@
 In this page is listed the different color codes to use to draw the image map.
-Clicking the link next to the Biome will redirect you towards <https://www.color-hex.com> in which you'll be able to view the color.
+Clicking the color code will redirect you towards <https://www.color-hex.com> in which you'll be able to view the color.
 | Biome name                       | Biome id |                         Biome color                          | Color Code |
 | -------------------------------- | -------: | :----------------------------------------------------------- |:-----------|
 | Ocean                            |        0 |              ![Ocean](https://imgur.com/NL50X3G.png)              |  [0x000070](https://www.color-hex.com/color/000070)  |
