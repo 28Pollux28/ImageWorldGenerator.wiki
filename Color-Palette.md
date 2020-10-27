@@ -1,4 +1,4 @@
-In this page is listed the different color codes to use to draw the image map.
+In this page are listed the different color codes you have to use to draw the image map.
 Clicking the color code will redirect you towards <https://www.color-hex.com> in which you'll be able to view the color.
 | Biome name                       | Biome id |                         Biome color                          | Color Code |
 | -------------------------------- | -------: | :----------------------------------------------------------- |:-----------|
