@@ -12,7 +12,7 @@
 * On the create world screen, cycle down the different world type option, until you find the Image Generator type. Set up your options and hit the Create New World button. Generation might be slower than normal generation. Don't worry, be patient and everything will be fine.
 
 ### On server versions :
-Go to your server.properties file and change the level-type field to `imggen`. As for client versions, generation can take more time than vanilla one.
+* Go to your server.properties file and change the level-type field to `imggen`. As for client versions, generation can take more time than vanilla one.
 
 ## Troubleshooting
 ### My World is an normal one 
@@ -21,7 +21,7 @@ Check if you've correctly set the World Type to Image Generator (client) or the 
 Check you've correctly place your image in the `../imggen/image` folder and correctly set its name in the config file.
 
 ### My game crashes or freezes when cycling down the World Types in the create world menu.
-Check if the Image you've set is not excessively big and/or your image scale is not to high too.
+Check if the image you've set is not excessively big and/or your image scale is not to high too.
 This is due to the mod generating cache for the biome for faster generation in the world.
 You can also try to increase the total RAM available to minecraft or ~~split your image in different parts~~`coming soon`
 
