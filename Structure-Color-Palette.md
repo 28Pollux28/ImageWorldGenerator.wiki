@@ -9,3 +9,5 @@ Clicking the color code will redirect you towards <https://www.color-hex.com> in
 | Jungle Pyramid                   | 5 |             ![Jungle Pyramid](https://imgur.com/Pw434pz.png)              |  [#537b09](https://www.color-hex.com/color/537b09)  |
 | Desert Pyramid                   | 6 |         ![Desert Pyramid](https://imgur.com/D8HmFPZ.png)          |  [#ffbc40](https://www.color-hex.com/color/ffbc40)  |
 | Igloo                            | 7 |       ![Igloo](https://imgur.com/RCHLn8g.png)         |  [#243f36](https://www.color-hex.com/color/243f36)  |
+| Shipwreck                        | 8 |         ![Shipwreck](https://imgur.com/g9HiEH9.png)          |  [#000090](https://www.color-hex.com/color/000090)  |
+| Shipwreck Beached                | 9 |             ![Shipwreck Beached](https://imgur.com/5cBLfZP.png)               |  [#fade55](https://www.color-hex.com/color/fade55)  |
