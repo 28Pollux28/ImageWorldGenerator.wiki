@@ -1,7 +1,11 @@
-In this page are listed the different color codes you have to use to draw the image map for the biomes.
+In this page are listed the different color codes you have to use to draw the image map for the structures.
 Clicking the color code will redirect you towards <https://www.color-hex.com> in which you'll be able to view the color.
 | Structure name                       | structure id |                         Structure color                          | Color Code |
 | :--------------------------------: | :-------: | :----------------------------------------------------------- |:-----------|
 | Pillager Outpost                 | 1 |       ![Pillager_Outpost](https://imgur.com/3iIlhok.png)        |  [#b5db88](https://www.color-hex.com/color/b5db88)  |
 | Mineshaft                        | 2 |             ![Mineshaft](https://imgur.com/2jAVBsi.png)              |  [#056621](https://www.color-hex.com/color/056621)  |
-| Mineshaft Mesa                   | 3 |            ![Badlands](https://imgur.com/rcTHdQm.png)             |  [#d94515](https://www.color-hex.com/color/d94515)  |
+| Mineshaft Mesa                   | 3 |            ![Mineshaft Mesa](https://imgur.com/rcTHdQm.png)             |  [#d94515](https://www.color-hex.com/color/d94515)  |
+| Mansion                          | 4 |          ![Mansion](https://imgur.com/qBpQf4D.png)            |  [#40511a](https://www.color-hex.com/color/40511a)  |
+| Jungle Pyramid                   | 5 |             ![Jungle Pyramid](https://imgur.com/Pw434pz.png)              |  [#537b09](https://www.color-hex.com/color/537b09)  |
+| Desert Pyramid                   | 6 |         ![Desert Pyramid](https://imgur.com/D8HmFPZ.png)          |  [#ffbc40](https://www.color-hex.com/color/ffbc40)  |
+| Igloo                            | 7 |       ![Igloo](https://imgur.com/RCHLn8g.png)         |  [#243f36](https://www.color-hex.com/color/243f36)  |
