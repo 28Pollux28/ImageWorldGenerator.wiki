@@ -16,4 +16,3 @@ This mod aim to allow you to shape your world as you want it, by creating an ima
 * Open an [issue](https://github.com/28Pollux28/ImageWorldGenerator/issues)
 ## What might be coming in a future update :
 * Structure's placement
-* 1.16.3 port
