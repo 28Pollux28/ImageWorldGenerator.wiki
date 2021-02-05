@@ -16,3 +16,4 @@ Clicking the color code will redirect you towards <https://www.color-hex.com> in
 | Monument                         | 12 |              ![Monument](https://imgur.com/NL50X3G.png)              |  [#000070](https://www.color-hex.com/color/000070)  |
 | Ocean Ruin Cold                  | 13 |           ![Ocean Ruin Cold](https://imgur.com/HDLMugh.png)            |  [#202070](https://www.color-hex.com/color/202070)  |
 | Ocean Ruin Warm                  | 14 |           ![Ocean Ruin Warm](https://imgur.com/9ilbzcK.png)            |  [#0000ac](https://www.color-hex.com/color/0000ac)  |
+| Fortress                |      170 |       ![Fortress](https://imgur.com/aU8YfTz.png)        |  [#5e3830](https://www.color-hex.com/color/5e3830)  |
