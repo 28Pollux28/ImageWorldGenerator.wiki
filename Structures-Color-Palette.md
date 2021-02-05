@@ -21,8 +21,15 @@ Clicking the color code will redirect you towards <https://www.color-hex.com> in
 | End City                        |      17 |             ![End City](https://imgur.com/s9oIj5a.png)             |  [#8080ff](https://www.color-hex.com/color/8080ff)  |
 | Buried Treasure              |       18 |          ![Buried Treasure](https://imgur.com/a1g4ZEs.png)            |  [#faf0c0](https://www.color-hex.com/color/faf0c0)  |
 | Bastion Remnant                 |      19 |         ![Bastion Remnant](https://imgur.com/UVGPH03.png)         |  [#403636](https://www.color-hex.com/color/403636)  |
-| Village Plains               |        1 |             ![Village Plains](https://imgur.com/pisAiYc.png)              |  [#8db360](https://www.color-hex.com/color/8db360)  |
-| Village Desert                |        2 |             ![Village Desert](https://imgur.com/mIX0qHG.png)              |  [#fa9418](https://www.color-hex.com/color/fa9418)  |
-| Village Savanna               |       35 |            ![Village Savanna](https://imgur.com/xEwBJLd.png)              |  [#bdb25f](https://www.color-hex.com/color/bdb25f)  |
-| Village Snowy Tundra           |       12 |          ![Village Snowy Tundra](https://imgur.com/KV560fN.png)           |  [#ffffff](https://www.color-hex.com/color/ffffff)  |
-| Village Taiga                |        5 |              ![Village Taiga](https://imgur.com/RkQxftx.png)              |  [#0b6659](https://www.color-hex.com/color/0b6659)  |
+| Village Plains               |     20 |             ![Village Plains](https://imgur.com/pisAiYc.png)              |  [#8db360](https://www.color-hex.com/color/8db360)  |
+| Village Desert                |     21 |             ![Village Desert](https://imgur.com/mIX0qHG.png)              |  [#fa9418](https://www.color-hex.com/color/fa9418)  |
+| Village Savanna               |       22 |            ![Village Savanna](https://imgur.com/xEwBJLd.png)              |  [#bdb25f](https://www.color-hex.com/color/bdb25f)  |
+| Village Snowy Tundra           |       23 |          ![Village Snowy Tundra](https://imgur.com/KV560fN.png)           |  [#ffffff](https://www.color-hex.com/color/ffffff)  |
+| Village Taiga                |       24 |              ![Village Taiga](https://imgur.com/RkQxftx.png)              |  [#0b6659](https://www.color-hex.com/color/0b6659)  |
+| Ruined Portal             |       25 |        ![Ruined Portal](https://imgur.com/ElNfUnJ.png)         |  [#dd0808](https://www.color-hex.com/color/dd0808)  |
+| Ruined Portal Desert      |       26 |          ![Ruined Portal Desert](https://imgur.com/8Pr9soB.png)           |  [#d25f12](https://www.color-hex.com/color/d25f12)  |
+| Ruined Portal Jungle      |       27 |          ![Ruined Portal Jungle](https://imgur.com/G9QGpdp.png)           |  [#2c4205](https://www.color-hex.com/color/2c4205)  |
+| Ruined Portal Swamp       |      28 |          ![Ruined Portal Swamp](https://imgur.com/le6Giwn.png)          |  [#2fffda](https://www.color-hex.com/color/2fffda)  |
+| Ruined Portal Mountains   |      29 |      ![Ruined Portal Mountains](https://imgur.com/fEOyHCJ.png)      |  [#789878](https://www.color-hex.com/color/789878)  |
+| Ruined Portal Ocean       |       30 |        ![Ruined Portal Ocean](https://imgur.com/8JJtwWl.png)         |  [#202038](https://www.color-hex.com/color/202038)  |
+| Ruined Portal Nether      |        31 |          ![Ruined Portal Nether](https://imgur.com/fPCXtWK.png)          |  [#bf3b3b](https://www.color-hex.com/color/bf3b3b)  |
