@@ -16,4 +16,13 @@ Clicking the color code will redirect you towards <https://www.color-hex.com> in
 | Monument                         | 12 |              ![Monument](https://imgur.com/NL50X3G.png)              |  [#000070](https://www.color-hex.com/color/000070)  |
 | Ocean Ruin Cold                  | 13 |           ![Ocean Ruin Cold](https://imgur.com/HDLMugh.png)            |  [#202070](https://www.color-hex.com/color/202070)  |
 | Ocean Ruin Warm                  | 14 |           ![Ocean Ruin Warm](https://imgur.com/9ilbzcK.png)            |  [#0000ac](https://www.color-hex.com/color/0000ac)  |
-| Fortress                |      170 |       ![Fortress](https://imgur.com/aU8YfTz.png)        |  [#5e3830](https://www.color-hex.com/color/5e3830)  |
+| Fortress                |      15 |       ![Fortress](https://imgur.com/aU8YfTz.png)        |  [#5e3830](https://www.color-hex.com/color/5e3830)  |
+| Nether Fossil                 |      16 |         ![Nether Fossil](https://imgur.com/UZ8h6K3.png)         |  [#49907b](https://www.color-hex.com/color/49907b)  |
+| End City                        |      17 |             ![End City](https://imgur.com/s9oIj5a.png)             |  [#8080ff](https://www.color-hex.com/color/8080ff)  |
+| Buried Treasure              |       18 |          ![Buried Treasure](https://imgur.com/a1g4ZEs.png)            |  [#faf0c0](https://www.color-hex.com/color/faf0c0)  |
+| Bastion Remnant                 |      19 |         ![Bastion Remnant](https://imgur.com/UVGPH03.png)         |  [#403636](https://www.color-hex.com/color/403636)  |
+| Village Plains               |        1 |             ![Village Plains](https://imgur.com/pisAiYc.png)              |  [#8db360](https://www.color-hex.com/color/8db360)  |
+| Village Desert                |        2 |             ![Village Desert](https://imgur.com/mIX0qHG.png)              |  [#fa9418](https://www.color-hex.com/color/fa9418)  |
+| Village Savanna               |       35 |            ![Village Savanna](https://imgur.com/xEwBJLd.png)              |  [#bdb25f](https://www.color-hex.com/color/bdb25f)  |
+| Village Snowy Tundra           |       12 |          ![Village Snowy Tundra](https://imgur.com/KV560fN.png)           |  [#ffffff](https://www.color-hex.com/color/ffffff)  |
+| Village Taiga                |        5 |              ![Village Taiga](https://imgur.com/RkQxftx.png)              |  [#0b6659](https://www.color-hex.com/color/0b6659)  |
