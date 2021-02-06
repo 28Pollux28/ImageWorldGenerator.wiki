@@ -9,7 +9,7 @@
 * Once drawn, save it (preferably in the png format) and place it in the imggen/image folder.
 * Then go to the config file, and set the imageName field to your image file name. Don't forget the extension.
 ### Structures
-* By default, the mod will generate structures using vanilla placement. To enable custom structures placement, go to the config file, then modify the `"customStructures"` field to `true`. You can let the `placeVanillaStructures`field if you want the vanilla structure placement and the custom placement.
+* By default, the mod will generate structures using vanilla placement. To enable custom structures placement, go to the config file, then modify the `"customStructures"` field to `true`. You can let the `placeVanillaStructures`field to `true` if you want the vanilla structure placement and the custom placement.
 * Unlike the biome generation, the Image for the structures has **specifics requirements** : 
   1. Each pixel corresponds to a block, the center of the image being the 0 0 coordinate of your world.
   2. The Background of the Image **MUST** be Black (0x000000 color code)
