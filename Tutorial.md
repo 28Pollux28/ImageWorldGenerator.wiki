@@ -10,7 +10,7 @@
 * Then go to the config file, and set the imageName field to your image file name. Don't forget the extension.
 ### Structures
 * By default, the mod will generate structures using vanilla placement. To enable custom structures placement, go to the config file, then modify the `"customStructures"` field to `true`. You can let the `placeVanillaStructures`field if you want the vanilla structure placement and the custom placement.
-* Unlike the biome generation, the Image for the structures has __**specifics requirements**__ : 
+* Unlike the biome generation, the Image for the structures has **specifics requirements** : 
   1. Each pixel corresponds to a block, the center of the image being the 0 0 coordinate of your world.
   2. The Background of the Image **MUST** be Black (0x000000 color code)
   3. To place a structure, use the corresponding [color code](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Structures-Color-Palette) and change **1** pixel where you want your structure to spawn.
