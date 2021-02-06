@@ -2,7 +2,7 @@
 ## How to use Image World Generator ?
 * Go to [curseforge.com](https://www.curseforge.com/minecraft/mc-mods/image-world-generator/files) and download the latest version of the mod for your game version.
 * Install fabric mod-loader for your game version (client or server), the fabric-api for your game version then place the mod file in the /mods folder and run it.
-* In your game folder a folder named config should have been created. Open imggen.json to start to configurate the mod. (more info [here]())
+* In your game folder a folder named config should have been created. Open imggen.json to start to configurate the mod.
 ## How to create my world ?
 ### Biomes
 * Image World Generator uses color codes so as to generate biomes in your world. Therefore, open your favorite image editor and draw your world biomes by using the color codes featured [here](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Biomes-Color-Palette)
