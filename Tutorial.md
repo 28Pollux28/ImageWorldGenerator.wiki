@@ -14,6 +14,7 @@
   1. Each pixel corresponds to a block, the center of the image being the 0 0 coordinate of your world.
   2. The Background of the Image **MUST** be Black (0x000000 color code)
   3. To place a structure, use the corresponding [color code](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Structures-Color-Palette) and change **1** pixel where you want your structure to spawn.
+
 **Not meeting those requirements could lead to numerous structures spawning at the same point**, resulting in this mess :![](https://i.imgur.com/XSUjX7d.png)
 ## Creating the world :
 ### On client versions :
