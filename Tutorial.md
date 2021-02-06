@@ -5,17 +5,18 @@
 * In your game folder a folder named config should have been created. Open imggen.json to start to configurate the mod. (more info [here]())
 ## How to create my world ?
 ### Biomes
-* Image World Generator uses color codes so as to generate biomes in your world. Therefore, open your favorite image editor and draw your world biomes by using the color codes featured [here](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Biome-Color-Palette)
+* Image World Generator uses color codes so as to generate biomes in your world. Therefore, open your favorite image editor and draw your world biomes by using the color codes featured [here](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Biomes-Color-Palette)
 * Once drawn, save it (preferably in the png format) and place it in the imggen/image folder.
 * Then go to the config file, and set the imageName field to your image file name. Don't forget the extension.
 ### Structures
-* By default, the mod will generate structures using vanilla placement. To enable custom structures placement, go to the config file, then modify the `"customStructures"` field to `true`.
+* By default, the mod will generate structures using vanilla placement. To enable custom structures placement, go to the config file, then modify the `"customStructures"` field to `true`. You can let the `placeVanillaStructures`field if you want the vanilla structure placement and the custom placement.
 * Unlike the biome generation, the Image for the structures has specifics requirements : 
   1. Each pixel corresponds to a block, the center of the image being the 0 0 coordinate of your world.
   2. The Background of the Image **MUST** be Black (0x000000 color code)
   3. To place a structure, use the corresponding [color code](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Structures-Color-Palette) and change **1** pixel where you want your structure to spawn.
 
 **Not meeting those requirements could lead to numerous structures spawning at the same point**, resulting in this mess :![](https://i.imgur.com/XSUjX7d.png)
+* Place the image in the same folder as the biome world map, then head toward the config file and change the `customStructureMap` field to your image file name. Don't forget the extension !
 ## Creating the world :
 ### On client versions :
 * On the create world screen, cycle down the different world type option, until you find the Image Generator type. Set up your options and hit the Create New World button. Generation might be slower than normal generation. Don't worry, be patient and everything will be fine.
