@@ -36,6 +36,6 @@ This is due to the mod generating cache for the biome for faster generation in t
 You can also try to increase the total RAM available to minecraft or ~~split your image in different parts~~`coming soon`
 
 ### There are some inconsistences on biome borders :
-When scaling up the image, the colors of the image may be changed on biome boundaries due to how scaling works. This is not something I can address, I highly suggest to play with the world scale and less with the image scale.
+When scaling up the image, the colors of the image may be changed on biome boundaries due to how scaling works. This is not something I can address.
 
 
