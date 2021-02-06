@@ -13,7 +13,7 @@
 * Unlike the biome generation, the Image for the structures has **specifics requirements** : 
   1. Each pixel corresponds to a block, the center of the image being the 0 0 coordinate of your world.
   2. The Background of the Image **MUST** be Black (0x000000 color code)
-  3. To place a structure, use the corresponding [color code](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Structures-Color-Palette) and change **1** pixel where you want your structure to spawn.
+  3. To place a structure, use the corresponding [color code](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Structures-Color-Palette) and change **the 1 pixel** where you want your structure to spawn.
 
 **Not meeting those requirements could lead to numerous structures spawning at the same point**, resulting in this mess :![](https://i.imgur.com/XSUjX7d.png)
 * Place the image in the same folder as the biome world map, then head toward the config file and change the `customStructureMap` field to your image file name. Don't forget the extension !
