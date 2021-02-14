@@ -7,7 +7,7 @@ This mod aim to allow you to shape your world as you want it, by creating an ima
 * [Biomes Color Palette](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Biomes-Color-Palette)
 * [Structures Color Palette](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Structures-Color-Palette)
 ## Custom Biome Support :
-* [Adding Custom Biomes](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Adding-Custom-Biomes)
+* [Adding Custom Biomes](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Adding-Custom-Biomes-or-Structures)
 ## Found a bug or want to suggest something ?
 * Open an [issue](https://github.com/28Pollux28/ImageWorldGenerator/issues)
 ## What might be coming in a future update :
