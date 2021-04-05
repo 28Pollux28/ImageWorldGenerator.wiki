@@ -42,7 +42,7 @@ Clicking the color code will redirect you towards <https://www.color-hex.com> in
 | Badlands                         |       37 |            ![Badlands](https://imgur.com/rcTHdQm.png)             |  [#d94515](https://www.color-hex.com/color/d94515)  |
 | Wooded Badlands Plateau          |       38 |    ![Wooded Badlands Plateau](https://imgur.com/2wgYBFs.png)      |  [b09765](https://www.color-hex.com/color/b09765)  |
 | Badlands Plateau                 |       39 |        ![Badlands Plateau](https://imgur.com/1MlU9W6.png)         |  [#ca8c65](https://www.color-hex.com/color/ca8c65)  |
-| Small End Islands                |       40 |       ![Small End Islands](https://imgur.com/kmQ7gh0.png)         |  [#8080ff](https://www.color-hex.com/color/8080ff)  |
+| Small End Islands                |       40 |       ![Small End Islands](https://imgur.com/a/91ucXfW.png)         |  [#7070ff](https://www.color-hex.com/color/7070ff)  |
 | End Midlands                     |       41 |          ![End Midlands](https://imgur.com/MunUhnQ.png)           |  [#8080ff](https://www.color-hex.com/color/8080ff)  |
 | End Highlands                    |       42 |         ![End Highlands](https://imgur.com/XWoB5Gl.png)           |  [#8080ff](https://www.color-hex.com/color/8080ff)  |
 | End Barrens                      |       43 |          ![End Barrens](https://imgur.com/51O9hKO.png)            |  [#8080ff](https://www.color-hex.com/color/8080ff)  |
