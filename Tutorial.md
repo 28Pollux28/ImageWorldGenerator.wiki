@@ -30,7 +30,7 @@
 * Go to your server.properties file and change the level-type field to `imggen`. As for client versions, generation can take more time than vanilla one.
 
 ## Advanced Settings
-* Head towards Advanced Settings
+* Head towards [Advanced Settings](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Advanced-Settings)
 ## Troubleshooting
 ### My World is an normal one 
 Check if you've correctly set the World Type to Image Generator (client) or the level-type in your server.properties to `imggen` (server)
