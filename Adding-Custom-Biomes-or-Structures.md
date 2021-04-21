@@ -19,7 +19,7 @@ You'll then need to precise an RGB code, in the format `0xRRGGBB` where RRGGBB i
 ## Can I add more than 2 custom biomes ?
 Of course ! Simply copy-paste a biome block and insert it between the two \[   -  \]:
 ```json
- customBiomes": [
+ "customBiomes": [
     {
       "biomeID": "modid:biomeid",
       "RGB": "0x000000"
@@ -62,7 +62,7 @@ You'll then need to precise an RGB code, in the format `0xRRGGBB` where RRGGBB i
 ## Can I add more than 2 custom structures ?
 Of course ! Simply copy-paste a structure block and insert it between the two \[   -  \]:
 ```json
- customStructuresRGB": [
+ "customStructuresRGB": [
     {
       "biomeID": "modid:structureid",
       "RGB": "0x000000"
