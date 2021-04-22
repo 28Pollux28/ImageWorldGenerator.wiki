@@ -9,10 +9,12 @@
 * The mod uses an image you have to draw using the color codes provided [here](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Biomes-Color-Palette) to place the biomes in the world. Therefore open your favorite image editor and draw your world.
 * Once the image is drawn, save it (I recommend using png format) and place it in the `/imggen/image/` folder.
 * Go to the config file, and set the `biomesImageScale` field to your image file name. Don't forget the extension.
+* You can find examples in the [Showcase](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Showcase).
 ### HeightMap
 * You can use a greyscale image to set the height of your world. To do so, draw a greyscale image, y=0 being 0x000000 (black) and y=255 0xFFFFFF (white). Save it and place it in the `/imggen/image/` folder.
 * Go to the config file, and set the `customHeightmap` field to true. Then, change the `heightMapName` field to match with the HeightMap image file name.
 * The water level (sea level) can be changed using the `seaLevel` field. Do note that if the height on the HeightMap is under the sea level, it will fill with water until it reaches the sea level.
+* You can find examples in the [Showcase](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Showcase)
 ### Structures
 * By default, the mod will generate structures using vanilla placement. To add custom structures placement, go to the config file, then modify the `"customStructures"` field to `true`. You can let the `placeVanillaStructures`field to `true` if you want the vanilla structure placement too. Note that you can enable them independently.
 * Unlike the biome generation, the image for the structures has **specific requirements** : 
