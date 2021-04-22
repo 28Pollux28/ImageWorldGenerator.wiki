@@ -36,4 +36,7 @@
 Check if you've correctly set the World Type to Image Generator (client) or the level-type in your server.properties to `imggen` (server)
 ### My World is only one biome
 Check you've correctly place your image in the `../imggen/image` folder and correctly set its name in the config file.
-
+### Max Image Size :
+The `width*height` of your images **MUST** be lower than `2147483647`. Super Large image support might come in a later version.
+### I get a `java.lang.OutOfMemoryError` when using the mod
+Image handling is memory intensive and this error means that minecraft doesn't have enough RAM allocated. Try to allocate more or reduce the size of your image.
