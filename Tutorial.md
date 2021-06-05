@@ -7,6 +7,7 @@
 ## How to create my world ?
 ### Biomes
 * The mod uses an image you have to draw using the color codes provided [here](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Biomes-Color-Palette) to place the biomes in the world. Therefore open your favorite image editor and draw your world.
+**Please do not use gradients on biome borders. Use sharp delimitations to avoid issues**
 * Once the image is drawn, save it (I recommend using png format) and place it in the `/imggen/image/` folder.
 * Go to the config file, and set the `biomesImageScale` field to your image file name. Don't forget the extension.
 * You can find examples in the [Showcase](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Showcase#biomes-image-).
@@ -22,7 +23,9 @@
   2. The Background of the Image **MUST** be Black (0x000000 color code). Don't use transparent.
   3. To place a structure, use the corresponding [color code](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Structures-Color-Palette) and change **the 1 pixel** where you want your structure to be placed.
 * Place the image in the `/imggen/image/` folder, then head toward the config file and change the `customStructuresImage` field to your image file name. Don't forget the extension !
-**Not meeting those requirements could lead to numerous structures spawning at the same point**, resulting in this mess :![](https://i.imgur.com/XSUjX7d.png)
+**Not meeting those requirements could lead to numerous structures spawning at the same point**, resulting in this mess :
+
+![](https://i.imgur.com/XSUjX7d.png)
 
 ## Creating the world :
 ### On client versions :
