@@ -49,8 +49,12 @@ Different BlackList applications are available :
 * Only on custom structure generation (Structures set using the structure image) : Set the `blackListApplication` field to `1`
 * On both : Set the `blackListApplication` field to `2`
 
+***
+
 ## Lake Generation : 
 Sometimes it happens that lakes are too frequent in the world. This field accept values between `0.0` and `1.0`. When set to 0, no lakes will be generated, when 1.0 won't alter the generation.
+
+***
 
 ## Image Segmentation :
 ### Image Segmentation width & height :
