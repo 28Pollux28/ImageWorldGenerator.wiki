@@ -50,4 +50,10 @@ Different BlackList applications are available :
 * On both : Set the `blackListApplication` field to `2`
 
 ## Lake Generation : 
-Sometimes it happens that lakes are too frequent in the world. This field accept values between `0.0` and `1.0`. When set to 0, no lakes will be generated, when 1.0 won't alter the generation. 
+Sometimes it happens that lakes are too frequent in the world. This field accept values between `0.0` and `1.0`. When set to 0, no lakes will be generated, when 1.0 won't alter the generation.
+
+## Image Segmentation :
+### Image Segmentation width & height :
+To generate the world, ImageWorldGenerator splits the original images into smaller images so as to reduce memory usage. With this option you can specify the height and width of the generated images. Larger width and height might be best to use if you use large original images but this will use more memory.
+### Image Cache Size :
+In order to maximize performance, ImageWorldGenerator loads in memory a number of segmented images in order to accelerate the world generation. This option let you specify how many segmented images for **each image type** will be loaded in memory. Higher numbers will result in more memory usage, but can lead to faster generation.
