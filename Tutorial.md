@@ -8,7 +8,7 @@
 ### Biomes
 * The mod uses an image you have to draw using the color codes provided [here](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Biomes-Color-Palette) to place the biomes in the world. Therefore open your favorite image editor and draw your world.
 **Please do not use gradients on biome borders. Use sharp delimitations to avoid issues**
-* Once the image is drawn, save it (I recommend using png format) and place it in the `/imggen/image/` folder.
+* Once the image is drawn, save it (**PNG format is mandatory !**) and place it in the `/imggen/image/` folder.
 * Go to the config file, and set the `biomesImageScale` field to your image file name. Don't forget the extension.
 * You can find examples in the [Showcase](https://github.com/28Pollux28/ImageWorldGenerator/wiki/Showcase#biomes-image-).
 ### HeightMap
